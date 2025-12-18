@@ -1,0 +1,55 @@
+Olist E-Commerce Analysis
+
+Tools: SQL, Python, Power BI, Excel
+
+Project Overview
+
+This project analyzes the Olist Brazilian E-commerce dataset to gain insights into sales performance, customer behavior, order delivery, and seller efficiency. The analysis helps identify key business metrics and operational bottlenecks to support data-driven decision-making.
+
+Objectives
+
+Analyze order trends, revenue, and customer distribution
+
+Evaluate delivery performance and shipping delays
+
+Identify top-performing products, sellers, and categories
+
+Track customer purchase behavior and order status
+
+Create interactive dashboards for business reporting
+
+Data Processing
+
+Imported raw data into SQL for structured querying and joins
+
+Cleaned and transformed datasets using Python (Pandas) and Excel
+
+Handled missing values, duplicates, and date conversions
+
+Analysis & Insights
+
+Calculated KPIs such as total orders, revenue, average delivery time, and cancellation rate
+
+Analyzed on-time vs delayed deliveries across regions
+
+Identified high-revenue categories and top sellers
+
+Evaluated customer repeat purchase behavior
+
+Visualization
+
+Built interactive Power BI dashboards to display:
+
+Sales and revenue trends
+
+Order status and delivery performance
+
+Category-wise and region-wise analysis
+
+Outcome
+
+Improved visibility into e-commerce operational performance
+
+Provided actionable insights to optimize logistics, seller performance, and customer experience
+
+Delivered structured MIS-style reports suitable for business stakeholders
